@@ -60,6 +60,11 @@
       "source": "/uae-temp-staffing",
       "destination": "/uae-temp-staffing/",
       "permanent": false
+    },
+    {
+      "source": "/uae-permanent-recruitment",
+      "destination": "/uae-permanent-recruitment/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -122,6 +127,10 @@
     {
       "source": "/uae-temp-staffing/",
       "destination": "/uae-temp-staffing/index.html"
+    },
+    {
+      "source": "/uae-permanent-recruitment/",
+      "destination": "/uae-permanent-recruitment/index.html"
     }
   ],
   "headers": [
