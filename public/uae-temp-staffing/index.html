@@ -79,7 +79,10 @@ header .logo img{width:120px}
 .ticks{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:12px}
 .ticks li{display:flex;gap:12px;align-items:flex-start;font-weight:600;color:var(--navy)}
 .ticks svg{color:#22b04a;margin-top:2px}
-.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+.stories-link{display:inline-flex;align-items:center;gap:8px;margin-bottom:30px;font-weight:700;font-size:15px;color:var(--blue);text-decoration:none}
+.stories-link:hover{text-decoration:underline}
+.stories-link svg{width:18px;height:18px}
 .proof{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line);padding-top:22px;max-width:560px}
 .proof div{padding-right:16px}
 .proof strong{display:block;font-size:30px;font-weight:900;color:var(--blue);line-height:1}
@@ -409,8 +412,9 @@ footer p{margin:0 0 6px}
       </ul>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="#get-staff" data-track="cta_hero">Request temp staff <svg class="i"><use href="#arrow"/></svg></a>
-        <a class="btn btn-ghost" href="#stories" data-track="cta_stories">See recent deployments</a>
+        <a class="btn btn-ghost" href="https://www.tascoutsourcing.com/en-ae/register-cv" data-track="register_cv_click">Register CV</a>
       </div>
+      <a class="stories-link" href="#stories" data-track="cta_stories">See recent deployments <svg class="i"><use href="#arrow"/></svg></a>
       <div class="proof">
         <div><strong>3,500+</strong><span>temporary staff deployed in 2025</span></div>
         <div><strong>Same day</strong><span>offer letters once you choose</span></div>
