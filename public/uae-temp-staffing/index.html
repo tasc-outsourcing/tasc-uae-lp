@@ -429,16 +429,31 @@ footer p{margin:0 0 6px}
         <form id="lp-form" novalidate>
           <div class="fstep" data-step="1">
             <label class="fld"><span>Company name*</span><input name="company" type="text" autocomplete="organization" required></label>
-            <label class="fld"><span>Company size*</span>
-              <select name="numemployees" required>
-                <option value="">Number of employees in the UAE</option>
-                <option value="1-5">1 to 5</option>
-                <option value="5-25">5 to 25</option>
-                <option value="25-50">25 to 50</option>
-                <option value="50-100">50 to 100</option>
-                <option value="100-500">100 to 500</option>
-                <option value="500-1000">500 to 1,000</option>
-                <option value="1000+">1,000+</option>
+            <label class="fld"><span>Company industry*</span>
+              <select name="business_sector" required>
+                <option value="">Select your industry</option>
+                <option value="Retail">Retail</option>
+                <option value="E-Commerce">E-commerce</option>
+                <option value="Hospitality">Hospitality</option>
+                <option value="Food &amp; Beverages">Food and beverage</option>
+                <option value="Logistics &amp; Supply Chain">Logistics and supply chain</option>
+                <option value="Events Services">Events</option>
+                <option value="Construction">Construction</option>
+                <option value="Facilities Services">Facilities management</option>
+                <option value="Healthcare">Healthcare</option>
+                <option value="Banking">Banking</option>
+                <option value="Financial Services">Financial services</option>
+                <option value="Information Technology &amp; Services">IT and technology</option>
+                <option value="Telecommunications">Telecommunications</option>
+                <option value="Oil &amp; Energy">Oil and energy</option>
+                <option value="Government Administration">Government</option>
+                <option value="Aviation &amp; Aerospace">Aviation and aerospace</option>
+                <option value="Automotive">Automotive</option>
+                <option value="Education">Education</option>
+                <option value="Manufacturing">Manufacturing</option>
+                <option value="Real Estate">Real estate</option>
+                <option value="Consumer Goods">Consumer goods</option>
+                <option value="Other">Other</option>
               </select>
             </label>
             <label class="fld"><span>Hiring requirement brief*</span><textarea name="hiring_requirement_brief" rows="4" placeholder="Roles, number of people, location, and the start and end dates" required></textarea></label>
@@ -747,7 +762,7 @@ footer p{margin:0 0 6px}
     if(!check(card.querySelector('.fstep[data-step="2"]'),err)) return;
     var btn=document.getElementById('submit-btn'); btn.disabled=true; btn.textContent='Sending...';
     var fd=new FormData(form), fields=[];
-    ['company','numemployees','hiring_requirement_brief','firstname','lastname','email'].forEach(function(k){fields.push({objectTypeId:'0-1',name:k,value:String(fd.get(k)||'').trim()})});
+    ['company','business_sector','hiring_requirement_brief','firstname','lastname','email'].forEach(function(k){fields.push({objectTypeId:'0-1',name:k,value:String(fd.get(k)||'').trim()})});
     var num=String(fd.get('phone')||'').trim().replace(/^0+/,'');
     fields.push({objectTypeId:'0-1',name:'phone',value:fd.get('dial')+' '+num});
     fields.push({objectTypeId:'0-1',name:'how_can_we_help_',value:SERVICE});
