@@ -55,6 +55,11 @@
       "source": "/uae-recruitment-agency",
       "destination": "/uae-recruitment-agency/",
       "permanent": false
+    },
+    {
+      "source": "/uae-temp-staffing",
+      "destination": "/uae-temp-staffing/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -113,6 +118,10 @@
     {
       "source": "/uae-recruitment-agency/",
       "destination": "/uae-recruitment-agency/index.html"
+    },
+    {
+      "source": "/uae-temp-staffing/",
+      "destination": "/uae-temp-staffing/index.html"
     }
   ],
   "headers": [
