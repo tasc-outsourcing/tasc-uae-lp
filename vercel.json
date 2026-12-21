@@ -65,6 +65,11 @@
       "source": "/uae-permanent-recruitment",
       "destination": "/uae-permanent-recruitment/",
       "permanent": false
+    },
+    {
+      "source": "/uae-emiratisation",
+      "destination": "/uae-emiratisation/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -131,6 +136,10 @@
     {
       "source": "/uae-permanent-recruitment/",
       "destination": "/uae-permanent-recruitment/index.html"
+    },
+    {
+      "source": "/uae-emiratisation/",
+      "destination": "/uae-emiratisation/index.html"
     }
   ],
   "headers": [
