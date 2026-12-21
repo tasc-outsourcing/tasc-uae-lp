@@ -352,6 +352,20 @@ footer p{margin:0 0 6px}
 
 
 /* why-tasc additions */
+.brands{background:#fff}
+.brand-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;text-align:left}
+.brand-card{display:flex;flex-direction:column;gap:8px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
+.brand-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,58,93,.12)}
+.brand-logo{height:56px;display:flex;align-items:center;margin-bottom:6px}
+.brand-logo img{max-height:48px;max-width:180px;width:auto;height:auto;object-fit:contain}
+.brand-card .sector{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--navy);background:var(--bg);border-radius:999px;padding:4px 10px}
+.brand-card h3{font-size:18px;color:var(--navy);margin:4px 0 0}
+.brand-card p{margin:0;font-size:14px;color:var(--text);flex:1}
+.brand-more{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--navy);margin-top:6px}
+.brand-more .i{width:16px;height:16px}
+@media (max-width:960px){.brand-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.brand-grid{grid-template-columns:1fr}}
+
 .svc-grid{grid-template-columns:repeat(4,1fr)}
 .svc-grid .ben{display:block;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
 .svc-grid .ben:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,58,93,.12)}
@@ -550,6 +564,17 @@ footer p{margin:0 0 6px}
   </div>
 </section>
 
+<section class="industries" id="industries">
+  <div class="wrap center">
+    <span class="eyebrow">Industries</span>
+    <h2>Industries we hire for</h2>
+    <p class="lead">Recruiters who know your sector, its roles and its hiring seasons.</p>
+    <div class="chips">
+      <span>E-commerce &amp; retail</span><span>Technology &amp; ICT</span><span>Logistics &amp; transport</span><span>Banking &amp; finance</span><span>Pharma &amp; healthcare</span><span>Government &amp; semi-government</span><span>Energy &amp; oil</span><span>Aviation &amp; automotive</span><span>Telecommunications</span><span>Hospitality</span><span>FMCG</span><span>Manufacturing &amp; engineering</span><span>Education</span><span>Media &amp; entertainment</span>
+    </div>
+  </div>
+</section>
+
 <section class="how">
   <div class="wrap center">
     <span class="eyebrow">Switching is simple</span>
@@ -586,6 +611,58 @@ footer p{margin:0 0 6px}
           <div class="award"><img src="/why-tasc/assets/img-client-logo-02.png" alt="Dubai Quality Appreciation Award"><strong>Dubai Quality Appreciation Award</strong><span>2020</span></div>
           <div class="award"><img src="/why-tasc/assets/img-client-logo-03.png" alt="Mohammed Bin Rashid Al Maktoum Business Excellence Award"><strong>Mohammed Bin Rashid Al Maktoum Business Excellence Award</strong><span>Dubai Chamber of Commerce and Industry</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="brands" id="group">
+  <div class="wrap center">
+    <span class="eyebrow">The TASC Group</span>
+    <h2>One group. Six specialist businesses.</h2>
+    <p class="lead">From company setup and hiring to technology talent, logistics and AI, each TASC business leads its own specialism, with one team coordinating them for you.</p>
+    <div class="brand-grid">
+      <a class="brand-card" href="https://www.tascoutsourcing.com/en-ae/solutions" target="_blank" rel="noopener" data-track="brand_click">
+        <span class="brand-logo"><img src="/why-tasc/assets/brand-tasc.svg" alt="TASC Outsourcing logo" loading="lazy" width="280" height="120"></span>
+        <span class="sector">Workforce and staffing</span>
+        <h3>TASC Outsourcing</h3>
+        <p>Contract staffing, permanent recruitment, RPO, EOR and managed services across the UAE and Saudi Arabia.</p>
+        <span class="brand-more">Visit TASC Outsourcing <svg class="i"><use href="#arrow"/></svg></span>
+      </a>
+      <a class="brand-card" href="https://www.tascoutsourcing.com/en-ae/corporate-services" target="_blank" rel="noopener" data-track="brand_click">
+        <span class="brand-logo"><img src="/why-tasc/assets/brand-tasc-corporate.svg" alt="TASC Corporate Services logo" loading="lazy" width="280" height="120"></span>
+        <span class="sector">Business setup and operations</span>
+        <h3>TASC Corporate Services</h3>
+        <p>Company formation, licensing, PRO and GRO, visas, payroll, banking, tax and accounting.</p>
+        <span class="brand-more">Visit TASC Corporate Services <svg class="i"><use href="#arrow"/></svg></span>
+      </a>
+      <a class="brand-card" href="https://aiqusolutions.com/" target="_blank" rel="noopener" data-track="brand_click">
+        <span class="brand-logo"><img src="/why-tasc/assets/brand-aiqu.svg" alt="AIQU logo" loading="lazy" width="280" height="120"></span>
+        <span class="sector">Technology talent and projects</span>
+        <h3>AIQU</h3>
+        <p>Specialist technology talent, staff augmentation and project teams across data and AI, cyber security, cloud and software.</p>
+        <span class="brand-more">Visit AIQU <svg class="i"><use href="#arrow"/></svg></span>
+      </a>
+      <a class="brand-card" href="https://futuremilez.com/" target="_blank" rel="noopener" data-track="brand_click">
+        <span class="brand-logo"><img src="/why-tasc/assets/brand-future-milez.svg" alt="Future Milez logo" loading="lazy" width="280" height="120"></span>
+        <span class="sector">Last mile and logistics</span>
+        <h3>Future Milez</h3>
+        <p>Riders, drivers, vehicles and managed manpower for last-mile delivery, warehousing, e-commerce, retail and FMCG.</p>
+        <span class="brand-more">Visit Future Milez <svg class="i"><use href="#arrow"/></svg></span>
+      </a>
+      <a class="brand-card" href="https://www.forsatak.com/?region=uae" target="_blank" rel="noopener" data-track="brand_click">
+        <span class="brand-logo"><img src="/why-tasc/assets/brand-forsatak.webp" alt="Forsatak logo" loading="lazy" width="280" height="120"></span>
+        <span class="sector">National talent platform</span>
+        <h3>Forsatak</h3>
+        <p>A hiring platform connecting employers with Emirati and Saudi jobseekers, with hiring handled by TASC.</p>
+        <span class="brand-more">Visit Forsatak <svg class="i"><use href="#arrow"/></svg></span>
+      </a>
+      <a class="brand-card" href="https://www.tascoutsourcing.com/en-ae/ai-studio" target="_blank" rel="noopener" data-track="brand_click">
+        <span class="brand-logo"><img src="/why-tasc/assets/brand-tasc.svg" alt="TASC logo" loading="lazy" width="280" height="120"></span>
+        <span class="sector">AI solutions</span>
+        <h3>TASC AI Studio</h3>
+        <p>AI tools for candidate screening, onboarding, translation and compliance, including Hyra.ai and TASC Translate.</p>
+        <span class="brand-more">Visit TASC AI Studio <svg class="i"><use href="#arrow"/></svg></span>
+      </a>
     </div>
   </div>
 </section>
