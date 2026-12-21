@@ -70,6 +70,11 @@
       "source": "/uae-emiratisation",
       "destination": "/uae-emiratisation/",
       "permanent": false
+    },
+    {
+      "source": "/why-tasc",
+      "destination": "/why-tasc/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -140,6 +145,10 @@
     {
       "source": "/uae-emiratisation/",
       "destination": "/uae-emiratisation/index.html"
+    },
+    {
+      "source": "/why-tasc/",
+      "destination": "/why-tasc/index.html"
     }
   ],
   "headers": [
